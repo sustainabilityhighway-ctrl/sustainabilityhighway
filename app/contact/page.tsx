@@ -2,7 +2,7 @@ import Contact from '../../components/Contact';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Contact Sustainability Highway | Riyadh KSA',
+    title: 'Contact Sustainability Highway | Jeddah KSA',
     description: 'Contact Sustainability Highway with a question, an article correction, a privacy request or an idea for a contribution.',
     alternates: { canonical: '/contact' },
     openGraph: {
