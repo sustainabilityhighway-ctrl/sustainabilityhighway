@@ -7,6 +7,10 @@ export interface Source {
 export const ARTICLES_UPDATED = '2026-12-24';
 
 const LEED_V4: Source = { title: 'USGBC: LEED v4', url: 'https://www.usgbc.org/leed/v4' };
+const LEED_V4_TEXT: Source = {
+    title: 'USGBC: LEED v4 BD+C rating system, July 2015 (PDF, copy hosted by the City of San Diego)',
+    url: 'https://www.sandiego.gov/cip/pdf/stadiumeir/2015-07-01_leed-v4.pdf',
+};
 const LEED_V5: Source = { title: 'USGBC: LEED v5', url: 'https://www.usgbc.org/leed/v5' };
 const LEED_CREDITS: Source = { title: 'USGBC: LEED credit library', url: 'https://www.usgbc.org/credits' };
 const LEED_GUIDE: Source = { title: 'USGBC: Guide to LEED Certification', url: 'https://www.usgbc.org/cert-guide' };
@@ -40,6 +44,15 @@ const HYDROGEN: Source = {
 
 const leed = (...extra: Source[]): Source[] => [LEED_V4, LEED_CREDITS, ...extra, LEED_V5, LEED_DATES];
 
+const RIYADH_WASTE: Source = {
+    title: 'Riyadh Municipality: demolition waste in road construction (July 2025)',
+    url: 'https://alriyadh.gov.sa/en/news/Riyadh-News-253',
+};
+const SEMAFOR_LINE: Source = {
+    title: 'Semafor: NEOM halts work on The Line until after 2030 (May 2026)',
+    url: 'https://semafor.com/article/05/22/2026/saudis-neom-halts-work-on-the-line-until-after-2030',
+};
+
 export const ARTICLE_SOURCES: Record<string, Source[]> = {
     'leed-certification-saudi-arabia-complete-guide': leed(
         LEED_GUIDE,
@@ -67,8 +80,8 @@ export const ARTICLE_SOURCES: Record<string, Source[]> = {
         { title: 'OECD: Global Plastics Outlook (2022)', url: 'https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html' },
         { title: 'OECD: Global Landscape of Extended Producer Responsibility', url: 'https://www.oecd.org/en/publications/global-landscape-of-extended-producer-responsibility_cdab7f59-en.html' },
     ],
-    'leed-and-mostadam-certification': [MOSTADAM_RES, MOSTADAM_COM, ...leed()],
-    'neoms-sustainability-goals': [{ title: 'NEOM: official website', url: 'https://www.neom.com/en-us' }, THE_LINE, HYDROGEN],
+    'leed-and-mostadam-certification': [MOSTADAM_RES, MOSTADAM_COM, ...leed(LEED_V4_TEXT)],
+    'neoms-sustainability-goals': [{ title: 'NEOM: official website', url: 'https://www.neom.com/en-us' }, { title: 'NEOM: Nature', url: 'https://www.neom.com/en-us/regions/nature' }, SEMAFOR_LINE, THE_LINE, HYDROGEN],
     'how-leed-certification-is-awarded': leed(LEED_GUIDE),
     'leed-certification-process-step-by-step': leed(LEED_GUIDE, LEED_FEES),
     'leed-prerequisites-explained': leed(),
@@ -76,13 +89,13 @@ export const ARTICLE_SOURCES: Record<string, Source[]> = {
     'leed-scorecard-explained': leed(RP_LOOKUP),
     'leed-documentation-requirements': leed(LEED_GUIDE),
     'leed-water-efficiency-strategies': leed({ title: 'US EPA: WaterSense Water Budget Tool', url: 'https://www.epa.gov/watersense/water-budget-tool' }),
-    'leed-sustainable-sites-requirements': leed(),
-    'leed-innovation-credits-explained': leed(),
-    'leed-regional-priority-credits': leed(RP_LOOKUP),
-    'leed-construction-waste-management-guide': leed(),
-    'leed-commissioning-requirements': leed(),
-    'leed-fundamental-vs-enhanced-commissioning': leed(),
-    'leed-epd-requirements-explained': leed({ title: 'ISO 14025: Type III environmental declarations', url: 'https://www.iso.org/standard/38131.html' }),
+    'leed-sustainable-sites-requirements': leed(LEED_V4_TEXT, MOSTADAM_COM),
+    'leed-innovation-credits-explained': leed(LEED_V4_TEXT, MOSTADAM_COM),
+    'leed-regional-priority-credits': leed(RP_LOOKUP, LEED_V4_TEXT, MOSTADAM_COM),
+    'leed-construction-waste-management-guide': leed(LEED_V4_TEXT, MOSTADAM_COM, RIYADH_WASTE),
+    'leed-commissioning-requirements': leed(LEED_V4_TEXT, MOSTADAM_COM),
+    'leed-fundamental-vs-enhanced-commissioning': leed(LEED_V4_TEXT),
+    'leed-epd-requirements-explained': leed(LEED_V4_TEXT, MOSTADAM_COM, { title: 'ISO 14025: Type III environmental declarations', url: 'https://www.iso.org/standard/38131.html' }),
     'leed-vs-mostadam-comprehensive-comparison': [MOSTADAM_RES, MOSTADAM_COM, ...leed(LEED_FEES)],
     'understanding-mostadam-categories-certification-levels-benefits': [MOSTADAM_RES, MOSTADAM_COM],
     'envision-sustainability-framework-infrastructure-guide': [ENVISION, ENVISION_VERIFY],
