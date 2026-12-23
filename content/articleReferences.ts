@@ -44,6 +44,7 @@ const HYDROGEN: Source = {
 
 const leed = (...extra: Source[]): Source[] => [LEED_V4, LEED_CREDITS, ...extra, LEED_V5, LEED_DATES];
 
+const LEED_PROCESS: Source = { title: 'USGBC: LEED certification guide for commercial projects', url: 'https://www.usgbc.org/tools/leed-certification/commercial' };
 const RIYADH_WASTE: Source = {
     title: 'Riyadh Municipality: demolition waste in road construction (July 2025)',
     url: 'https://alriyadh.gov.sa/en/news/Riyadh-News-253',
@@ -76,19 +77,22 @@ export const ARTICLE_SOURCES: Record<string, Source[]> = {
         { title: 'RWDI: The Saudi Building Code', url: 'https://rwdi.com/en_ca/projects/the-saudi-building-code-1' },
     ],
     'extended-producer-responsibility-guide': [
+        { title: 'MWAN: Saudi Waste Management Law', url: 'https://www.mwan.gov.sa/en/waste-management-system-v' },
+        { title: 'European Commission: packaging waste', url: 'https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en' },
+        { title: 'European Commission: EPR for small businesses', url: 'https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste/extended-producer-responsibility-packaging-small-businesses_en' },
         { title: 'World Bank: What a Waste 3.0 (2026)', url: 'https://www.worldbank.org/en/publication/what-a-waste' },
         { title: 'OECD: Global Plastics Outlook (2022)', url: 'https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html' },
         { title: 'OECD: Global Landscape of Extended Producer Responsibility', url: 'https://www.oecd.org/en/publications/global-landscape-of-extended-producer-responsibility_cdab7f59-en.html' },
     ],
     'leed-and-mostadam-certification': [MOSTADAM_RES, MOSTADAM_COM, ...leed(LEED_V4_TEXT)],
     'neoms-sustainability-goals': [{ title: 'NEOM: official website', url: 'https://www.neom.com/en-us' }, { title: 'NEOM: Nature', url: 'https://www.neom.com/en-us/regions/nature' }, SEMAFOR_LINE, THE_LINE, HYDROGEN],
-    'how-leed-certification-is-awarded': leed(LEED_GUIDE),
-    'leed-certification-process-step-by-step': leed(LEED_GUIDE, LEED_FEES),
-    'leed-prerequisites-explained': leed(),
-    'leed-credits-vs-prerequisites': leed(),
-    'leed-scorecard-explained': leed(RP_LOOKUP),
-    'leed-documentation-requirements': leed(LEED_GUIDE),
-    'leed-water-efficiency-strategies': leed({ title: 'US EPA: WaterSense Water Budget Tool', url: 'https://www.epa.gov/watersense/water-budget-tool' }),
+    'how-leed-certification-is-awarded': leed(LEED_PROCESS, LEED_FEES),
+    'leed-certification-process-step-by-step': leed(LEED_PROCESS, LEED_FEES),
+    'leed-prerequisites-explained': leed(LEED_V4_TEXT),
+    'leed-credits-vs-prerequisites': leed(LEED_V4_TEXT, MOSTADAM_COM),
+    'leed-scorecard-explained': leed(LEED_V4_TEXT, RP_LOOKUP),
+    'leed-documentation-requirements': leed(LEED_PROCESS, LEED_V4_TEXT),
+    'leed-water-efficiency-strategies': leed(LEED_V4_TEXT, MOSTADAM_COM, { title: 'US EPA: WaterSense Water Budget Tool', url: 'https://www.epa.gov/watersense/water-budget-tool' }),
     'leed-sustainable-sites-requirements': leed(LEED_V4_TEXT, MOSTADAM_COM),
     'leed-innovation-credits-explained': leed(LEED_V4_TEXT, MOSTADAM_COM),
     'leed-regional-priority-credits': leed(RP_LOOKUP, LEED_V4_TEXT, MOSTADAM_COM),
