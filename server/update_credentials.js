@@ -4,8 +4,9 @@ const bcrypt = require('bcrypt');
 const prisma = new PrismaClient();
 
 async function main() {
+    if (!process.env.ADMIN_PASSWORD) throw new Error('Set the ADMIN_PASSWORD environment variable first.');
     const email = 'sustainabilityhighway@gmail.com';
-    const password = 'Zooni@2024';
+    const password = process.env.ADMIN_PASSWORD;
     const hashedPassword = await bcrypt.hash(password, 10);
 
     const user = await prisma.user.upsert({

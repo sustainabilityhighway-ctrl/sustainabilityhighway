@@ -16,7 +16,7 @@ const MostadamPage: React.FC = () => {
                     <span className="text-[#C5A059]">Mostadam</span> Integration
                 </h1>
                 <p className="text-xl text-white/70 leading-relaxed font-light">
-                    Aligned with Vision 2030, Mostadam is Saudi Arabia's premier sustainability rating system, ensuring buildings are resilient, culturally responsive, and resource-efficient.
+                    Mostadam is a Saudi rating system for sustainable buildings and communities, aligned with the Saudi Building Code.
                 </p>
             </div>
 
@@ -30,16 +30,16 @@ const MostadamPage: React.FC = () => {
                             <div>
                                 <h2 className="text-3xl font-bold font-heading text-white mb-4">Why Mostadam?</h2>
                                 <p className="text-white/80 leading-relaxed text-lg">
-                                    Developed by the Ministry of Housing, Mostadam goes beyond standard energy metrics. It incorporates <span className="text-[#C5A059] font-semibold">local climatic interaction</span>, <span className="text-[#C5A059] font-semibold">cultural identity</span>, and <span className="text-[#C5A059] font-semibold">economic impact</span>. It is the gold standard for residential and commercial developments within the Kingdom.
+                                    Developed by Sustainable Building, Mostadam goes beyond standard energy metrics. It incorporates <span className="text-[#C5A059] font-semibold">local climatic interaction</span>, <span className="text-[#C5A059] font-semibold">cultural identity</span>, and <span className="text-[#C5A059] font-semibold">economic impact</span>. Separate manuals cover residential buildings, commercial buildings and communities.
                                 </p>
                             </div>
 
                             <ul className="space-y-4">
                                 {[
-                                    "Tailored for Desert Climates",
+                                    "Aligned With the Saudi Building Code",
                                     "Supports Vision 2030 Goals",
-                                    "Enhances Occupant Health & Comfort",
-                                    "Optimizes Water Conservation"
+                                    "Covers Occupant Health & Comfort",
+                                    "Mandatory Water Performance Credits"
                                 ].map((item, index) => (
                                     <li key={index} className="flex items-center gap-3">
                                         <CheckCircle className="text-[#C5A059] w-6 h-6 flex-shrink-0" />
@@ -52,7 +52,7 @@ const MostadamPage: React.FC = () => {
                             <div className="relative rounded-xl overflow-hidden shadow-2xl border border-white/10 group">
                                 <img
                                     src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=800&auto=format&fit=crop"
-                                    alt="Mostadam Sustainable Building"
+                                    alt="Building (stock photo)"
                                     className="w-full h-96 object-cover transform group-hover:scale-105 transition-transform duration-700"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-[#041612] to-transparent opacity-60"></div>
@@ -71,8 +71,8 @@ const MostadamPage: React.FC = () => {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {[
-                        { icon: Droplets, title: "Water Conservation", desc: "Prioritizing smart irrigation and high-efficiency fixtures to combat water scarcity." },
-                        { icon: Sun, title: "Energy Performance", desc: "Optimizing envelopes and systems to reduce cooling loads in high-temperature environments." },
+                        { icon: Droplets, title: "Water Conservation", desc: "Mandatory minimums: 10% less indoor water use and 50% less potable irrigation water than the baselines." },
+                        { icon: Sun, title: "Energy Performance", desc: "Compliance with the energy code or better performance than an ASHRAE baseline, plus commissioning and metering." },
                         { icon: Heart, title: "Health & Comfort", desc: "Ensuring high indoor air quality and thermal comfort for occupants." },
                         { icon: MapPin, title: "Site & Transport", desc: "Connecting communities through sustainable planning and mobility solutions." },
                         { icon: Award, title: "Education & Innovation", desc: "Promoting awareness and novel solutions in green building." },

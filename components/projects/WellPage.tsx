@@ -24,7 +24,7 @@ const WellPage: React.FC = () => {
                             <div>
                                 <h2 className="text-3xl font-bold font-heading text-blue-400 mb-4">Building for Wellness</h2>
                                 <p className="text-white/80 leading-relaxed text-lg">
-                                    We spend 90% of our time indoors. WELL certification ensures that this time contributes to our health rather than detracting from it. From air quality to mental well-being, WELL revolutionizes the way we think about indoor spaces.
+                                    Many people spend most of their time indoors. The WELL Building Standard, run by the International WELL Building Institute, sets requirements for spaces that support health, from air and water quality to light and mental well-being.
                                 </p>
                             </div>
 
@@ -39,8 +39,8 @@ const WellPage: React.FC = () => {
                         <div className="flex-1 w-full">
                             <div className="relative rounded-xl overflow-hidden shadow-2xl border border-white/10 group">
                                 <img
-                                    src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&auto=format&fit=crop" // Placeholder
-                                    alt="WELL Certified Interior"
+                                    src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800&auto=format&fit=crop"
+                                    alt="Seedling held in hands (stock photo)"
                                     className="w-full h-96 object-cover transform group-hover:scale-105 transition-transform duration-700"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-[#041612] to-transparent opacity-60"></div>

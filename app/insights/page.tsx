@@ -6,7 +6,9 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
     title: 'Sustainability Insights | Vision 2030 News',
     description: 'Expert knowledge on Vision 2030, LEED, Mostadam, and sustainable construction in Saudi Arabia.',
+    alternates: { canonical: '/insights' },
     openGraph: {
+        images: ['/og-image.jpg'],
         url: 'https://sustainabilityhighway.com/insights',
     }
 }
@@ -46,7 +48,7 @@ export default async function InsightsPage() {
                         Sustainability <span className="text-[#C5A059]">Insights</span>
                     </h1>
                     <p className="text-white/60 text-lg max-w-2xl mx-auto">
-                        Expert knowledge on Vision 2030, LEED, Mostadam, and sustainable construction in Saudi Arabia
+                        Guides to Vision 2030, LEED, Mostadam and sustainable construction in Saudi Arabia
                     </p>
                 </div>
 

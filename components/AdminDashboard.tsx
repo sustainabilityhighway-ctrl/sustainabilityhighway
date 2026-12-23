@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { api } from '../services/api';
+import { supabase } from '../services/supabaseClient';
 import dynamic from 'next/dynamic';
 import {
     LayoutDashboard, FileText, Settings, LogOut, Plus, Search,
@@ -97,7 +98,15 @@ export default function AdminDashboard() {
     const [showImport, setShowImport] = useState(false);
     const [importTopic, setImportTopic] = useState('');
     const [isGenerating, setIsGenerating] = useState(false);
+    const [authorised, setAuthorised] = useState(false);
     const router = useRouter();
+
+    const signOut = async () => {
+        await supabase.auth.signOut();
+        localStorage.removeItem('adminToken');
+        localStorage.removeItem('adminUser');
+        router.push('/admin/login');
+    };
 
     useEffect(() => {
         const savedMode = localStorage.getItem('adminTheme');
@@ -106,9 +115,16 @@ export default function AdminDashboard() {
         if (mode) document.documentElement.classList.add('dark');
         else document.documentElement.classList.remove('dark');
 
-        const token = localStorage.getItem('adminToken');
-        if (!token) router.push('/admin/login');
-        else fetchData();
+        // Ask the auth server, rather than trusting whatever is in localStorage.
+        supabase.auth.getUser().then(({ data, error }) => {
+            if (error || !data.user) {
+                localStorage.removeItem('adminToken');
+                router.replace('/admin/login');
+                return;
+            }
+            setAuthorised(true);
+            fetchData();
+        });
     }, []);
 
     const fetchData = async () => {
@@ -281,6 +297,8 @@ export default function AdminDashboard() {
         </div>
     );
 
+    if (!authorised) return <div className="min-h-screen bg-[#041612]" />;
+
     return (
         <div className={`min-h-screen flex ${isDarkMode ? 'bg-[#041612] text-white' : 'bg-[#F8FAFC] text-slate-900'} font-sans`}>
             {/* Minimal Sidebar */}
@@ -301,7 +319,7 @@ export default function AdminDashboard() {
                     ))}
                 </nav>
                 <div className="pt-10 border-t border-white/5 space-y-4">
-                    <button onClick={() => { localStorage.clear(); router.push('/admin/login'); }} className="flex items-center gap-4 px-6 text-red-500/50 hover:text-red-500 text-[10px] font-black uppercase tracking-[0.2em] transition-all"><LogOut className="w-4 h-4" /> Sign Out</button>
+                    <button onClick={signOut} className="flex items-center gap-4 px-6 text-red-500/50 hover:text-red-500 text-[10px] font-black uppercase tracking-[0.2em] transition-all"><LogOut className="w-4 h-4" /> Sign Out</button>
                 </div>
             </aside>
 

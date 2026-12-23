@@ -1,11 +1,5 @@
-import Login from '../../components/Login';
-import { Metadata } from 'next';
-
-export const metadata: Metadata = {
-    title: 'Login | Sustainability Highway',
-    robots: 'noindex, nofollow',
-}
+import { redirect } from 'next/navigation';
 
 export default function LoginPage() {
-    return <Login />;
+    redirect('/admin/login');
 }

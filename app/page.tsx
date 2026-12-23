@@ -2,6 +2,9 @@ import Hero from '../components/Hero'
 import HomeBody from '../components/HomeBody'
 import { STATIC_BLOGS } from '../staticBlogs'
 import { supabase } from '../services/supabaseClient'
+import { Metadata } from 'next'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 async function getPublishedBlogs() {
     try {

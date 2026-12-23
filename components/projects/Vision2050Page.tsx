@@ -10,7 +10,7 @@ const Vision2050Page: React.FC = () => {
                     Vision <span className="text-emerald-400">2050</span>
                 </h1>
                 <p className="text-xl text-white/70 leading-relaxed font-light">
-                    Transforming the future. Aligned with global Net Zero goals and Saudi Arabia's long-term sustainability implementation.
+                    What Saudi Arabia has announced for the period after Vision 2030. “Vision 2050” is our heading for this topic, not the name of an official government programme.
                 </p>
             </div>
 
@@ -22,24 +22,24 @@ const Vision2050Page: React.FC = () => {
                     <div className="flex flex-col gap-12 text-center relative z-10">
                         <h2 className="text-4xl font-bold font-heading text-white">The Road to Net Zero</h2>
                         <p className="text-white/80 leading-relaxed text-lg max-w-3xl mx-auto">
-                            The journey doesn't stop at 2030. Vision 2050 represents the long-term commitment to a circular economy, complete decarbonization, and the restoration of natural ecosystems. It is about creating a legacy that thrives for generations.
+                            In 2021 Saudi Arabia announced an aim to reach net-zero emissions by 2060 through its circular carbon economy approach. The target covers emissions produced within the Kingdom, not those from exported oil and gas used elsewhere.
                         </p>
 
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
                             <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-emerald-400/50 transition-colors">
-                                <h3 className="text-3xl font-black text-emerald-400 mb-2">0%</h3>
-                                <p className="text-white/70 font-medium">Carbon Emissions</p>
-                                <p className="text-white/40 text-sm mt-3">Targeting complete neutrality across all sectors.</p>
+                                <h3 className="text-3xl font-black text-emerald-400 mb-2">2060</h3>
+                                <p className="text-white/70 font-medium">Net-Zero Target Year</p>
+                                <p className="text-white/40 text-sm mt-3">Announced in October 2021.</p>
                             </div>
                             <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-emerald-400/50 transition-colors">
-                                <h3 className="text-3xl font-black text-emerald-400 mb-2">100%</h3>
-                                <p className="text-white/70 font-medium">Renewable Energy</p>
-                                <p className="text-white/40 text-sm mt-3">Solar and hydrogen powering the nation.</p>
+                                <h3 className="text-3xl font-black text-emerald-400 mb-2">50%</h3>
+                                <p className="text-white/70 font-medium">Renewable Power by 2030</p>
+                                <p className="text-white/40 text-sm mt-3">A Saudi Green Initiative target.</p>
                             </div>
                             <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-emerald-400/50 transition-colors">
-                                <h3 className="text-3xl font-black text-emerald-400 mb-2">Circular</h3>
-                                <p className="text-white/70 font-medium">Economy Model</p>
-                                <p className="text-white/40 text-sm mt-3">Designing waste out of the system entirely.</p>
+                                <h3 className="text-3xl font-black text-emerald-400 mb-2">278 Mtpa</h3>
+                                <p className="text-white/70 font-medium">Emissions Cut by 2030</p>
+                                <p className="text-white/40 text-sm mt-3">A Saudi Green Initiative target.</p>
                             </div>
                         </div>
                     </div>
@@ -61,7 +61,7 @@ const Vision2050Page: React.FC = () => {
                         <div>
                             <h3 className="text-xl font-bold mb-2">Ecosystem Restoration</h3>
                             <p className="text-white/60">
-                                Reversing desertification through massive afforestation projects like the Saudi Green Initiative, creating microclimates and habitats.
+                                The Saudi Green Initiative has a long-term goal of planting 10 billion trees and aims to protect more than 30% of the Kingdom's land and sea.
                             </p>
                         </div>
                     </div>
@@ -73,7 +73,7 @@ const Vision2050Page: React.FC = () => {
                         <div>
                             <h3 className="text-xl font-bold mb-2">Circular Innovation</h3>
                             <p className="text-white/60">
-                                Moving beyond recycling to regenerative design, where products are designed for reuse and biological materials are returned to the earth.
+                                Circular design keeps products and materials in use for longer and reduces waste.
                             </p>
                         </div>
                     </div>
@@ -85,7 +85,7 @@ const Vision2050Page: React.FC = () => {
                         <div>
                             <h3 className="text-xl font-bold mb-2">Energy Transition</h3>
                             <p className="text-white/60">
-                                Scaling hydrogen production and export, positioning the Kingdom as a global leader in clean energy carriers.
+                                The NEOM green hydrogen project is designed to produce up to 600 tonnes a day. Commercial operation is targeted for 2027.
                             </p>
                         </div>
                     </div>
@@ -97,7 +97,7 @@ const Vision2050Page: React.FC = () => {
                         <div>
                             <h3 className="text-xl font-bold mb-2">Sustainable Economy</h3>
                             <p className="text-white/60">
-                                Decoupling economic growth from resource consumption, ensuring prosperity through knowledge-based and green industries.
+                                Vision 2030 aims to diversify the economy and reduce its dependence on oil.
                             </p>
                         </div>
                     </div>
@@ -110,25 +110,25 @@ const Vision2050Page: React.FC = () => {
                         <div>
                             <h2 className="text-3xl font-bold font-heading text-white mb-4">NEOM & The Line</h2>
                             <p className="text-white/80 leading-relaxed text-lg">
-                                At the heart of Vision 2050 lies NEOM, a living laboratory for entrepreneurship and innovation. 'The Line', a cognitive city stretching 170km, redefines urban living with zero cars, zero streets, and zero carbon emissions.
+                                The figures below are from NEOM's original plan for The Line, a 170 km linear city without cars. The project has since been scaled back and phased, and 2026 reports describe a first phase of about 2.4 km. Read our NEOM article for more.
                             </p>
                         </div>
                         <div className="grid grid-cols-2 gap-6">
                             <div className="bg-[#0A201A] p-6 rounded-xl border border-white/5">
                                 <h3 className="text-2xl font-bold text-emerald-400 mb-1">95%</h3>
-                                <p className="text-white/60 text-sm">Land Preserved for Nature</p>
+                                <p className="text-white/60 text-sm">Land for Nature (Goal)</p>
                             </div>
                             <div className="bg-[#0A201A] p-6 rounded-xl border border-white/5">
                                 <h3 className="text-2xl font-bold text-emerald-400 mb-1">100%</h3>
-                                <p className="text-white/60 text-sm">Clean Energy</p>
+                                <p className="text-white/60 text-sm">Renewable Energy (Goal)</p>
                             </div>
                             <div className="bg-[#0A201A] p-6 rounded-xl border border-white/5">
                                 <h3 className="text-2xl font-bold text-emerald-400 mb-1">20min</h3>
-                                <p className="text-white/60 text-sm">End-to-End Transit</p>
+                                <p className="text-white/60 text-sm">Transit (Original Plan)</p>
                             </div>
                             <div className="bg-[#0A201A] p-6 rounded-xl border border-white/5">
                                 <h3 className="text-2xl font-bold text-emerald-400 mb-1">9M</h3>
-                                <p className="text-white/60 text-sm">Projected Residents</p>
+                                <p className="text-white/60 text-sm">Residents (Original Plan)</p>
                             </div>
                         </div>
                     </div>
@@ -143,8 +143,8 @@ const Vision2050Page: React.FC = () => {
                             </div>
                             <div className="h-40 rounded-2xl overflow-hidden border border-white/10 group">
                                 <img
-                                    src="https://images.unsplash.com/photo-1518005052351-e3b7d67df647?q=80&w=800&auto=format&fit=crop"
-                                    alt="Green Energy"
+                                    src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=800&auto=format&fit=crop"
+                                    alt="Solar panels (stock photo)"
                                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>

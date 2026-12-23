@@ -3,8 +3,10 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: 'Contact Sustainability Highway | Riyadh KSA',
-    description: 'Get in touch with Saudi Arabia\'s leading sustainability consultants for LEED and Mostadam certification projects.',
+    description: 'Contact Sustainability Highway with a question, an article correction, a privacy request or an idea for a contribution.',
+    alternates: { canonical: '/contact' },
     openGraph: {
+        images: ['/og-image.jpg'],
         url: 'https://sustainabilityhighway.com/contact',
     }
 }

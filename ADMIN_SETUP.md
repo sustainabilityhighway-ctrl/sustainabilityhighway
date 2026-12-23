@@ -13,7 +13,7 @@ Both the **frontend** and **backend** servers are running successfully:
 ## 🔐 Admin Login Credentials
 
 **Email**: `sustainabilityhighway@gmail.com`  
-**Password**: `Zooni@2024`
+**Password**: `(stored in your password manager)`
 
 ---
 
@@ -27,7 +27,7 @@ http://localhost:3000/admin/login
 
 ### Step 2: Login
 1. Enter the email: `sustainabilityhighway@gmail.com`
-2. Enter the password: `Zooni@2024`
+2. Enter the password: `(stored in your password manager)`
 3. Click "Access Portal"
 
 ### Step 3: Explore the Dashboard

@@ -13,7 +13,7 @@ API Docs:        http://localhost:3001/docs
 🔐 CREDENTIALS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Email:    sustainabilityhighway@gmail.com
-Password: Zooni@2024
+Password: (stored in your password manager)
 
 ⚡ QUICK COMMANDS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

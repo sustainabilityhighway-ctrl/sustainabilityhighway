@@ -3,6 +3,9 @@ import { notFound } from 'next/navigation';
 import { supabase } from '../../../services/supabaseClient'; // Adjusted path: app/blog/[slug]/ -> ../../../
 import { STATIC_BLOGS } from '../../../staticBlogs';
 import { Metadata } from 'next';
+import { ARTICLES_UPDATED, ARTICLE_SOURCES, isLeedV4Article } from '../../../content/articleReferences';
+import { getArticleAuthor } from '../../../lib/authors';
+import { SITE } from '../../../lib/site';
 
 // In Next.js 15, params is a Promise. We'll type it defensively or assume async.
 type Props = {
@@ -81,6 +84,7 @@ export async function generateMetadata(
     return {
         title: blog.meta_title || blog.title,
         description: blog.meta_description,
+        alternates: { canonical: `/blogs/${blog.slug}` },
         openGraph: {
             title: blog.meta_title || blog.title,
             description: blog.meta_description,
@@ -90,6 +94,19 @@ export async function generateMetadata(
         },
         // Schema logic could be added here or via script in body
     }
+}
+
+const formatDate = (value: string) =>
+    new Date(value).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+const ARTICLE_TYPES = ['Article', 'TechArticle', 'BlogPosting', 'NewsArticle'];
+
+/** Keeps the article's stored structured data, with an accurate author and modified date. */
+function withArticleFacts(node: any, facts: Record<string, unknown>): any {
+    if (Array.isArray(node)) return node.map((item) => withArticleFacts(item, facts));
+    if (!node || typeof node !== 'object') return node;
+    if (Array.isArray(node['@graph'])) return { ...node, '@graph': withArticleFacts(node['@graph'], facts) };
+    return ARTICLE_TYPES.includes(node['@type']) ? { ...node, ...facts } : node;
 }
 
 export default async function BlogPage(props: Props) {
@@ -108,6 +125,17 @@ export default async function BlogPage(props: Props) {
             blog.faq_data = [];
         }
     }
+
+    const sources = ARTICLE_SOURCES[blog.slug] || [];
+    const updated = sources.length > 0 ? ARTICLES_UPDATED : blog.created_at;
+    const author = getArticleAuthor(blog.slug);
+    const authorHref = `/authors#${author ? author.slug : 'sustainability-highway'}`;
+    const schema = withArticleFacts(blog.schema_data, {
+        author: { '@type': author ? 'Person' : 'Organization', name: author ? author.name : SITE.name, url: `${SITE.url}${authorHref}` },
+        dateModified: new Date(updated).toISOString(),
+    });
+    // The page title is the only H1, so headings inside the article start at H2.
+    const content = (blog.content || '').replace(/<(\/?)h1\b/g, '<$1h2');
 
     return (
         <div className="min-h-screen bg-gradient-to-b from-[#041612] to-[#0B2B24]">
@@ -137,6 +165,18 @@ export default async function BlogPage(props: Props) {
                         {blog.title}
                     </h1>
 
+                    <p className="text-sm text-white/60 mb-8">
+                        By <Link href={authorHref} className="text-[#4CAF50] underline">{author ? author.name : SITE.name}</Link>
+                        {' · '}Published {formatDate(blog.created_at)}
+                        {' · '}Updated {formatDate(updated)}
+                    </p>
+
+                    {isLeedV4Article(blog.slug) && (
+                        <p className="text-sm text-white/80 border-l-4 border-[#C5A059] bg-white/5 p-4 mb-8">
+                            <strong>Version note:</strong> unless stated otherwise, credit names, points and thresholds here refer to LEED v4 BD+C. LEED v5 is also open for registration and differs, so check the version your project is registered under.
+                        </p>
+                    )}
+
                     <div
                         className="prose prose-invert prose-lg max-w-none
                                prose-headings:text-white prose-headings:font-heading
@@ -145,7 +185,7 @@ export default async function BlogPage(props: Props) {
                                prose-strong:text-[#C5A059] prose-strong:font-bold
                                prose-ul:text-white/80 prose-li:marker:text-[#4CAF50]
                                prose-img:rounded-xl prose-img:border prose-img:border-white/10"
-                        dangerouslySetInnerHTML={{ __html: blog.content || '' }}
+                        dangerouslySetInnerHTML={{ __html: content }}
                     />
 
                     {/* FAQ Section */}
@@ -166,14 +206,29 @@ export default async function BlogPage(props: Props) {
                             </div>
                         </div>
                     )}
+                    {sources.length > 0 && (
+                        <section className="mt-16 border-t border-white/10 pt-10">
+                            <h2 className="text-2xl font-bold text-white mb-4 font-heading">Sources and further reading</h2>
+                            <ul className="list-disc pl-6 space-y-2 text-white/80">
+                                {sources.map((source) => (
+                                    <li key={source.url}>
+                                        <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-[#4CAF50] underline">{source.title}</a>
+                                    </li>
+                                ))}
+                            </ul>
+                            <p className="text-sm text-white/60 mt-6">
+                                Found an error? <Link href="/contact" className="underline">Tell us</Link>. See our <Link href="/editorial-standards" className="underline">editorial standards</Link>.
+                            </p>
+                        </section>
+                    )}
                 </article>
             </div>
 
             {/* Schema markup */}
-            {blog.schema_data && (
+            {schema && (
                 <script
                     type="application/ld+json"
-                    dangerouslySetInnerHTML={{ __html: JSON.stringify(blog.schema_data) }}
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
                 />
             )}
         </div>

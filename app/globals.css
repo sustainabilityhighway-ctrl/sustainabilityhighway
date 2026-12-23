@@ -126,7 +126,6 @@ button:focus {
     pointer-events: none;
     opacity: 0.03;
     z-index: 9999;
-    background-image: url('https://grainy-gradients.vercel.app/noise.svg');
 }
 
 /* Custom Utilities for Gradient Animations */
@@ -140,4 +139,37 @@ button:focus {
 
 .bg-pos-100 {
     background-position: 100% 0%;
+}
+/* Keep wide article tables and decorative shapes from widening the page on phones */
+html,
+body {
+    overflow-x: clip;
+}
+
+@media (max-width: 767px) {
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+/* Long words in display-size headings do not fit on phones */
+@media (max-width: 767px) {
+    h1, h2, h3 {
+        overflow-wrap: break-word;
+    }
+
+    h1.text-5xl {
+        font-size: 2.25rem;
+        line-height: 1.15;
+    }
+
+    h2.text-5xl,
+    h2.text-4xl,
+    h3.text-4xl {
+        font-size: 1.5rem;
+        line-height: 1.25;
+        letter-spacing: normal;
+    }
 }

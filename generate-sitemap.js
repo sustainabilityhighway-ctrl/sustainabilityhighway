@@ -43,7 +43,14 @@ async function generateSitemap() {
         { url: '/projects/mostadam', priority: '0.8', changefreq: 'weekly' },
         { url: '/projects/envision', priority: '0.7', changefreq: 'monthly' },
         { url: '/projects/well', priority: '0.7', changefreq: 'monthly' },
-        { url: '/projects/vision-2050', priority: '0.7', changefreq: 'monthly' }
+        { url: '/projects/vision-2050', priority: '0.7', changefreq: 'monthly' },
+        { url: '/projects/green-riyadh', priority: '0.7', changefreq: 'monthly' },
+        { url: '/about', priority: '0.5', changefreq: 'monthly' },
+        { url: '/authors', priority: '0.5', changefreq: 'monthly' },
+        { url: '/editorial-standards', priority: '0.5', changefreq: 'monthly' },
+        { url: '/contact', priority: '0.5', changefreq: 'yearly' },
+        { url: '/privacy-policy', priority: '0.3', changefreq: 'yearly' },
+        { url: '/terms', priority: '0.3', changefreq: 'yearly' }
     ];
 
     const blogPages = blogs.map(blog => ({

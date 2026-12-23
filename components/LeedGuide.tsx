@@ -28,7 +28,7 @@ const LeedGuide: React.FC = () => {
                         <div className="flex-1 space-y-6">
                             <h2 className="text-3xl font-bold font-heading text-[#C5A059]">What is LEED?</h2>
                             <p className="text-white/80 leading-relaxed text-lg">
-                                LEED (Leadership in Energy and Environmental Design) is the world's most widely used green building rating system. It provides a framework for healthy, highly efficient, and cost-saving green buildings. LEED certification is a globally recognized symbol of sustainability achievement and leadership.
+                                LEED (Leadership in Energy and Environmental Design) is one of the world's most widely used green building rating systems. It provides a framework for healthy, highly efficient, and cost-saving green buildings. LEED certification is a globally recognized symbol of sustainability achievement and leadership.
                             </p>
                             <p className="text-white/80 leading-relaxed text-lg">
                                 It works for all buildings—from homes to corporate headquarters—at all phases of development. Projects pursuing LEED certification earn points for various green building strategies across several categories.
@@ -37,7 +37,7 @@ const LeedGuide: React.FC = () => {
                         <div className="flex-1">
                             <img
                                 src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=800&auto=format&fit=crop"
-                                alt="LEED Building"
+                                alt="Office interior (stock photo)"
                                 className="rounded-xl shadow-lg w-full object-cover h-80"
                             />
                         </div>
@@ -129,7 +129,7 @@ const LeedGuide: React.FC = () => {
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Certification Levels</h2>
                     <div className="h-1 w-24 bg-[#4CAF50] mx-auto rounded-full mb-6"></div>
                     <p className="text-white/60 max-w-2xl mx-auto">
-                        Projects earn points across the categories above. The total score determines the level of LEED certification achieved.
+                        Projects earn points across the categories above. The total score determines the certification level. LEED v5 is now open for registration alongside v4 and v4.1, so check which version applies to your project.
                     </p>
                 </div>
 
@@ -155,64 +155,43 @@ const LeedGuide: React.FC = () => {
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Green Landmarks of Saudi Arabia</h2>
                     <div className="h-1 w-24 bg-[#C5A059] mx-auto rounded-full mb-6"></div>
                     <p className="text-white/60 max-w-2xl mx-auto">
-                        Saudi Arabia is home to some of the world's most advanced sustainable buildings.
+                        Well-known projects reported to hold LEED Platinum. The USGBC project directory lists the current status of each one.
                     </p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {/* Project 1 */}
                     <div className="bg-[#0B2B24] rounded-2xl overflow-hidden border border-white/5 group">
-                        <div className="h-64 overflow-hidden relative">
-                            <img
-                                src="https://www.kaust.edu.sa/images/default-source/news-2022/kaust-campus-aerial.jpg?sfvrsn=5c1b6b5d_2"
-                                alt="KAUST"
-                                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                            />
-                            <div className="absolute top-4 right-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</div>
-                        </div>
                         <div className="p-8">
+                            <span className="inline-block mb-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</span>
                             <h3 className="text-xl font-bold mb-2">KAUST</h3>
                             <p className="text-white/60 text-sm mb-4">Thuwal, KSA</p>
                             <p className="text-white/80 text-sm leading-relaxed">
-                                King Abdullah University of Science and Technology was the Kingdom's first LEED Platinum campus, setting a global benchmark for sustainable research facilities.
+                                King Abdullah University of Science and Technology was the Kingdom's first LEED-certified project and, when it was certified, was described as the world's largest LEED Platinum project.
                             </p>
                         </div>
                     </div>
 
                     {/* Project 2 */}
                     <div className="bg-[#0B2B24] rounded-2xl overflow-hidden border border-white/5 group">
-                        <div className="h-64 overflow-hidden relative">
-                            <img
-                                src="https://images.unsplash.com/photo-1546955121-d0ba64964e6e?w=800&auto=format&fit=crop"
-                                alt="KAFD"
-                                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                            />
-                            <div className="absolute top-4 right-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</div>
-                        </div>
                         <div className="p-8">
+                            <span className="inline-block mb-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</span>
                             <h3 className="text-xl font-bold mb-2">KAFD</h3>
                             <p className="text-white/60 text-sm mb-4">Riyadh, KSA</p>
                             <p className="text-white/80 text-sm leading-relaxed">
-                                King Abdullah Financial District is the world's largest LEED Platinum certified neighborhood project, integrating smart systems across 1.6 million sqm.
+                                King Abdullah Financial District covers about 1.6 million square metres and is reported to hold LEED for Neighborhood Development Stage 2 Platinum, which certifies the district plan.
                             </p>
                         </div>
                     </div>
 
                     {/* Project 3 */}
                     <div className="bg-[#0B2B24] rounded-2xl overflow-hidden border border-white/5 group">
-                        <div className="h-64 overflow-hidden relative">
-                            <img
-                                src="https://www.kapsarc.org/wp-content/uploads/2018/10/KAPSARC-Hero-1-1.jpg"
-                                alt="KAPSARC"
-                                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                            />
-                            <div className="absolute top-4 right-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</div>
-                        </div>
                         <div className="p-8">
+                            <span className="inline-block mb-4 bg-[#E5E4E2] text-black text-xs font-bold px-3 py-1 rounded-full">PLATINUM</span>
                             <h3 className="text-xl font-bold mb-2">KAPSARC</h3>
                             <p className="text-white/60 text-sm mb-4">Riyadh, KSA</p>
                             <p className="text-white/80 text-sm leading-relaxed">
-                                Designed by Zaha Hadid, the King Abdullah Petroleum Studies and Research Center is a futuristic modular structure maximizing solar and wind energy.
+                                Designed by Zaha Hadid Architects, the King Abdullah Petroleum Studies and Research Center holds several LEED Platinum certifications.
                             </p>
                         </div>
                     </div>
@@ -266,7 +245,7 @@ const LeedGuide: React.FC = () => {
                             <Heart className="w-12 h-12 text-white mx-auto mb-6 opacity-80" />
                             <h3 className="text-xl font-bold mb-3 text-white">Human Health</h3>
                             <p className="text-white/60">
-                                Creating healthier environments that improve the well-being and productivity of Saudi citizens.
+                                Encouraging healthier indoor environments through better air quality, daylight and thermal comfort.
                             </p>
                         </div>
                         <div className="text-center">

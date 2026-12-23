@@ -25,3 +25,7 @@ build/
 *.njsproj
 *.sln
 *.sw?
+
+# Local account exports
+server/users.txt
+server/admin_id.txt

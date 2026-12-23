@@ -1,22 +1,19 @@
 "use client";
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Clock, Globe, MessageSquare, CheckCircle, HelpCircle } from 'lucide-react';
+import { Mail, Send, Globe, HelpCircle } from 'lucide-react';
+import { SITE, SOCIALS } from '../lib/site';
 
 const Contact: React.FC = () => {
     const [formState, setFormState] = useState({
         name: '',
-        email: '',
         subject: '',
         message: ''
     });
-    const [isSubmitted, setIsSubmitted] = useState(false);
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
-        // Simulate submission
-        setIsSubmitted(true);
-        setTimeout(() => setIsSubmitted(false), 3000);
-        setFormState({ name: '', email: '', subject: '', message: '' });
+        const body = `${formState.message}\n\n${formState.name}`;
+        window.location.href = `mailto:${SITE.contactEmail}?subject=${encodeURIComponent(formState.subject)}&body=${encodeURIComponent(body)}`;
     };
 
     const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -27,7 +24,7 @@ const Contact: React.FC = () => {
     };
 
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-24 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-36 pb-20">
             {/* Header */}
             <div className="text-center max-w-4xl mx-auto px-6 mb-16">
                 <span className="text-[#4CAF50] font-bold tracking-widest uppercase text-sm mb-4 block">Let's Connect</span>
@@ -35,12 +32,12 @@ const Contact: React.FC = () => {
                     Get in <span className="text-[#C5A059]">Touch</span>
                 </h1>
                 <p className="text-xl text-white/70 leading-relaxed font-light">
-                    Have a project in mind? Looking for LEED consultancy or Mostadam certification? We are here to help you achieve your sustainability goals.
+                    Ask a question, report an error in an article or suggest a topic.
                 </p>
             </div>
 
             <div className="max-w-7xl mx-auto px-6">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+                <div className={SITE.contactEmail ? 'grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24' : 'max-w-3xl mx-auto'}>
 
                     {/* Contact Information */}
                     <div className="space-y-12">
@@ -50,11 +47,19 @@ const Contact: React.FC = () => {
                                 <div className="bg-[#4CAF50]/10 w-12 h-12 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50] transition-colors">
                                     <Mail className="text-[#4CAF50] w-6 h-6 group-hover:text-[#041612]" />
                                 </div>
-                                <h3 className="text-2xl font-bold mb-2 font-heading">Online Inquiry</h3>
+                                <h3 className="text-2xl font-bold mb-2 font-heading">{SITE.contactEmail ? 'Email' : 'Send Us a Message'}</h3>
                                 <p className="text-white/60 mb-4">
-                                    We are a digital-first platform dedicated to providing the latest sustainability insights. For specific inquiries, partnership opportunities, or content corrections, please reach out via email.
+                                    For questions, corrections, privacy requests or contributions, please {SITE.contactEmail ? 'email us' : 'send a private message to one of our pages'}.
                                 </p>
-                                <a href="mailto:info@sustainabilityhighway.com" className="text-[#C5A059] font-bold text-lg tracking-wide hover:underline">info@sustainabilityhighway.com</a>
+                                {SITE.contactEmail ? (
+                                    <a href={`mailto:${SITE.contactEmail}`} className="text-[#C5A059] font-bold text-lg tracking-wide hover:underline break-all">{SITE.contactEmail}</a>
+                                ) : (
+                                    <div className="flex flex-wrap gap-x-6 gap-y-3 text-[#C5A059] font-bold text-lg">
+                                        <a href={SOCIALS.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a>
+                                        <a href={SOCIALS.facebook} target="_blank" rel="noopener noreferrer" className="hover:underline">Facebook</a>
+                                        <a href={SOCIALS.instagram} target="_blank" rel="noopener noreferrer" className="hover:underline">Instagram</a>
+                                    </div>
+                                )}
                             </div>
                         </div>
 
@@ -64,20 +69,11 @@ const Contact: React.FC = () => {
                             <div className="space-y-6">
                                 <div className="flex gap-4">
                                     <div className="bg-white/5 p-2 rounded-lg h-10 w-10 flex items-center justify-center flex-shrink-0">
-                                        <Clock size={20} className="text-[#C5A059]" />
-                                    </div>
-                                    <div>
-                                        <h4 className="font-bold mb-1">Response Time?</h4>
-                                        <p className="text-white/60 text-sm">We aim to respond to general inquiries within 24-48 hours.</p>
-                                    </div>
-                                </div>
-                                <div className="flex gap-4">
-                                    <div className="bg-white/5 p-2 rounded-lg h-10 w-10 flex items-center justify-center flex-shrink-0">
                                         <HelpCircle size={20} className="text-[#C5A059]" />
                                     </div>
                                     <div>
                                         <h4 className="font-bold mb-1">Do you offer services?</h4>
-                                        <p className="text-white/60 text-sm">No. We are a digital content platform. We do not provide construction or certification services directly.</p>
+                                        <p className="text-white/60 text-sm">No. We publish information and do not provide consultancy, construction or certification services.</p>
                                     </div>
                                 </div>
                                 <div className="flex gap-4">
@@ -86,78 +82,60 @@ const Contact: React.FC = () => {
                                     </div>
                                     <div>
                                         <h4 className="font-bold mb-1">Can I contribute?</h4>
-                                        <p className="text-white/60 text-sm">Yes! We welcome guest posts from sustainability experts. Contact us to discuss.</p>
+                                        <p className="text-white/60 text-sm">Yes. We welcome articles from people who work in sustainability, engineering and construction.</p>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    {/* Contact Form */}
-                    <div className="bg-[#0A1F18] p-8 md:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
-                        {isSubmitted ? (
-                            <div className="absolute inset-0 bg-[#0A1F18] z-20 flex flex-col items-center justify-center text-center p-12 transition-all">
-                                <div className="w-20 h-20 bg-[#4CAF50] rounded-full flex items-center justify-center mb-6">
-                                    <CheckCircle size={40} className="text-[#041612]" />
-                                </div>
-                                <h3 className="text-2xl font-bold mb-2">Message Sent!</h3>
-                                <p className="text-white/60">Thank you for reaching out. We'll be in touch shortly.</p>
-                            </div>
-                        ) : null}
-
-                        <h2 className="text-3xl font-bold mb-8 font-heading">Send a Message</h2>
+                    {/* Contact Form: needs a mailbox to send to */}
+                    {SITE.contactEmail && <div className="bg-[#0A1F18] p-8 md:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
+                        <h2 className="text-3xl font-bold mb-4 font-heading">Write a Message</h2>
+                        <p className="text-white/60 text-sm mb-8">This opens the message in your own email app, where you can check it and send it.</p>
                         <form onSubmit={handleSubmit} className="space-y-6">
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
                                 <div className="space-y-2">
-                                    <label className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Your Name</label>
+                                    <label htmlFor="contact-name" className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Your Name</label>
                                     <input
+                                        id="contact-name"
                                         type="text"
                                         name="name"
                                         value={formState.name}
                                         onChange={handleChange}
                                         className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#4CAF50] transition-colors"
-                                        placeholder="John Doe"
-                                        required
-                                    />
-                                </div>
-                                <div className="space-y-2">
-                                    <label className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Email Address</label>
-                                    <input
-                                        type="email"
-                                        name="email"
-                                        value={formState.email}
-                                        onChange={handleChange}
-                                        className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#4CAF50] transition-colors"
-                                        placeholder="john@example.com"
+                                        autoComplete="name"
                                         required
                                     />
                                 </div>
                             </div>
 
                             <div className="space-y-2">
-                                <label className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Subject</label>
+                                <label htmlFor="contact-subject" className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Subject</label>
                                 <select
+                                    id="contact-subject"
+                                    required
                                     name="subject"
                                     value={formState.subject}
                                     onChange={(e) => setFormState({ ...formState, subject: e.target.value })}
                                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#4CAF50] transition-colors"
                                 >
-                                    <option value="" disabled selected>Select a topic</option>
-                                    <option value="leed" className="bg-[#041612]">LEED Certification</option>
-                                    <option value="mostadam" className="bg-[#041612]">Mostadam Rating</option>
-                                    <option value="consultancy" className="bg-[#041612]">General Consultancy</option>
-                                    <option value="other" className="bg-[#041612]">Other Inquiry</option>
+                                    <option value="" disabled className="bg-[#041612]">Select a topic</option>
+                                    {['Question', 'Article correction', 'Privacy request', 'Contribution', 'Other'].map((topic) => (
+                                        <option key={topic} value={topic} className="bg-[#041612]">{topic}</option>
+                                    ))}
                                 </select>
                             </div>
 
                             <div className="space-y-2">
-                                <label className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Message</label>
+                                <label htmlFor="contact-message" className="text-sm font-bold text-[#C5A059] uppercase tracking-wide">Message</label>
                                 <textarea
+                                    id="contact-message"
                                     name="message"
                                     value={formState.message}
                                     onChange={handleChange}
                                     className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-[#4CAF50] transition-colors h-40 resize-none"
-                                    placeholder="Tell us about your project..."
+                                    placeholder="If you are reporting an error, please include the page address."
                                     required
                                 ></textarea>
                             </div>
@@ -167,10 +145,10 @@ const Contact: React.FC = () => {
                                 className="w-full bg-[#4CAF50] hover:bg-[#45a049] text-white font-bold py-4 rounded-xl shadow-lg shadow-[#4CAF50]/20 flex items-center justify-center gap-2 transition-all duration-300 transform hover:-translate-y-1"
                             >
                                 <Send size={20} />
-                                <span>Send Message</span>
+                                <span>Open in Email App</span>
                             </button>
                         </form>
-                    </div>
+                    </div>}
                 </div>
             </div>
         </div>

@@ -5,23 +5,23 @@ import { Plus, Minus, HelpCircle } from 'lucide-react';
 const faqs = [
     {
         question: "What is the difference between LEED and Mostadam?",
-        answer: "LEED (Leadership in Energy and Environmental Design) is an international green building certification system, while Mostadam is Saudi Arabia’s local rating system tailored to the region's specific environmental challenges and Vision 2030 goals."
+        answer: "LEED (Leadership in Energy and Environmental Design) is an international green building certification system, while Mostadam is Saudi Arabia’s local rating system aligned with the Saudi Building Code."
     },
     {
         question: "How much can I save with a sustainable building?",
-        answer: "Green buildings typically reduce energy usage by 30-50% and water consumption by 40%. These operational savings, combined with increased property value, provide a strong return on investment within 3-5 years."
+        answer: "It depends on the design, local tariffs and how the building is operated, so there is no reliable single figure. A project-specific energy model and water calculation give a better estimate than a general percentage."
     },
     {
-        question: "Do you support projects outside of Riyadh?",
-        answer: "Yes, we operate across the entire Kingdom of Saudi Arabia, including Jeddah, Dammam, NEOM, and The Red Sea Project, providing on-site and remote consultancy."
+        question: "Do you provide certification or consultancy services?",
+        answer: "No. Sustainability Highway publishes information only. For project support, look for a consultant whose LEED or Mostadam credentials you can verify."
     },
     {
         question: "Is certification mandatory for all new buildings?",
-        answer: "While not mandatory for all private projects yet, it is a requirement for many government and mega-projects. However, new regulations are increasingly favoring sustainable practices, making early adoption a strategic advantage."
+        answer: "LEED is voluntary unless a contract requires it. Mostadam may be requested by a client or tender, so check with them and the relevant authority. Saudi Building Code requirements apply separately."
     },
     {
         question: "How long does the certification process take?",
-        answer: "The process runs parallel to your project's design and construction. Typically, final certification is achieved 3-6 months after project completion and documentation submission."
+        answer: "It runs alongside design and construction. For LEED, each review stage typically takes about 20-25 business days, plus the time the team needs to respond to comments."
     }
 ];
 
@@ -43,7 +43,7 @@ const FAQ: React.FC = () => {
                         Frequently Asked <span className="gold-text">Questions</span>
                     </h2>
                     <p className="text-white/60 text-lg max-w-2xl mx-auto">
-                        Get clear answers about sustainability audits, green building certifications, and how we help you achieve your goals.
+                        Short answers to common questions about green building certification.
                     </p>
                 </div>
 

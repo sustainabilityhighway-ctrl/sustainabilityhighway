@@ -4,6 +4,7 @@ import { Inter, Montserrat } from 'next/font/google'
 import './globals.css'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import AdConsent from '../components/AdConsent'
 
 // Just standard layout for now.
 
@@ -13,7 +14,7 @@ const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-montserrat
 export const metadata: Metadata = {
     metadataBase: new URL('https://sustainabilityhighway.com'),
     title: 'Sustainability Highway | Vision 2030 LEED & Mostadam Insights in Saudi Arabia',
-    description: 'Your premier source for sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news for Saudi Arabia.',
+    description: 'Sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news for Saudi Arabia.',
     keywords: 'Vision 2030, LEED KSA, Mostadam, sustainability Saudi Arabia, green building, NEOM, construction KSA updates',
     authors: [{ name: 'Sustainability Highway' }],
     robots: 'index, follow',
@@ -25,14 +26,14 @@ export const metadata: Metadata = {
         type: 'website',
         url: 'https://sustainabilityhighway.com/',
         title: 'Sustainability Highway | Vision 2030 LEED & Mostadam Insights',
-        description: 'Your premier source for sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news.',
+        description: 'Sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news.',
         images: ['https://sustainabilityhighway.com/og-image.jpg'],
     },
     twitter: {
         card: 'summary_large_image',
-        site: '@sustainability_hw',
+        site: '@Sustainabi66623',
         title: 'Sustainability Highway | Vision 2030 LEED & Mostadam Insights',
-        description: 'Your premier source for sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news.',
+        description: 'Sustainability insights for Vision 2030 projects in KSA. LEED certification guides, Mostadam rating info, and green building news.',
         images: ['https://sustainabilityhighway.com/og-image.jpg'],
     },
     verification: {
@@ -48,6 +49,8 @@ export default function RootLayout({
     return (
         <html lang="en" className={`${inter.variable} ${montserrat.variable}`}>
             <head>
+                {/* Must run before the AdSense script: no ad requests until AdConsent allows them. */}
+                <script dangerouslySetInnerHTML={{ __html: '(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1;' }} />
                 <script
                     async
                     src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1796167759884670"
@@ -59,6 +62,7 @@ export default function RootLayout({
                 <Navbar />
                 {children}
                 <Footer />
+                <AdConsent />
             </body>
         </html>
     )
