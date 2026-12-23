@@ -2,9 +2,8 @@ export const SITE = {
     name: 'Sustainability Highway',
     url: 'https://sustainabilityhighway.com',
     location: 'Jeddah, Saudi Arabia',
-    // The domain has no mail (MX) records yet, so no address is published. Once a mailbox receives
-    // mail, put it here: the contact form, privacy policy and footer then switch to email.
-    contactEmail: '',
+    // Shown in the footer, contact page and privacy policy, and used by the contact form.
+    contactEmail: 'sustainabilityhighway@gmail.com',
 };
 
 /** Public profile pages, not the private page-management URLs. */
