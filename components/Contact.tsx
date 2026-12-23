@@ -52,7 +52,7 @@ const Contact: React.FC = () => {
                                     For questions, corrections, privacy requests or contributions, please {SITE.contactEmail ? 'email us' : 'send a private message to one of our pages'}.
                                 </p>
                                 {SITE.contactEmail ? (
-                                    <a href={`mailto:${SITE.contactEmail}`} className="text-[#C5A059] font-bold text-lg tracking-wide hover:underline break-all">{SITE.contactEmail}</a>
+                                    <a href={`mailto:${SITE.contactEmail}`} className="text-[#C5A059] font-bold text-sm sm:text-lg hover:underline break-all">{SITE.contactEmail}</a>
                                 ) : (
                                     <div className="flex flex-wrap gap-x-6 gap-y-3 text-[#C5A059] font-bold text-lg">
                                         <a href={SOCIALS.linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline">LinkedIn</a>
