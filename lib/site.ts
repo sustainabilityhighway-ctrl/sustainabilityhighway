@@ -1,7 +1,7 @@
 export const SITE = {
     name: 'Sustainability Highway',
     url: 'https://sustainabilityhighway.com',
-    location: 'Riyadh, Saudi Arabia',
+    location: 'Jeddah, Saudi Arabia',
     // The domain has no mail (MX) records yet, so no address is published. Once a mailbox receives
     // mail, put it here: the contact form, privacy policy and footer then switch to email.
     contactEmail: '',

@@ -32,7 +32,7 @@ const Footer: React.FC = () => {
                     </p>
                     <div className="flex items-center gap-2 text-sm text-[#4CAF50] font-bold">
                         <MapPin size={16} />
-                        <span>Riyadh, Saudi Arabia</span>
+                        <span>{SITE.location}</span>
                     </div>
                 </div>
 
@@ -45,6 +45,8 @@ const Footer: React.FC = () => {
                         <li><Link href="/authors" className="hover:text-white transition-colors">Authors</Link></li>
                         <li><Link href="/editorial-standards" className="hover:text-white transition-colors">Editorial Standards</Link></li>
                         <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+                        <li><Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
+                        <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link></li>
                     </ul>
                 </div>
 
