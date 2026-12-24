@@ -24,19 +24,19 @@ const Contact: React.FC = () => {
     };
 
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-36 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-24 md:pt-36 pb-14 md:pb-20">
             {/* Header */}
-            <div className="text-center max-w-4xl mx-auto px-6 mb-16">
+            <div className="text-center max-w-4xl mx-auto px-4 md:px-6 mb-8 md:mb-16">
                 <span className="text-[#4CAF50] font-bold tracking-widest uppercase text-sm mb-4 block">Let's Connect</span>
                 <h1 className="text-5xl md:text-6xl font-black mb-6 font-heading">
                     Get in <span className="text-[#C5A059]">Touch</span>
                 </h1>
-                <p className="text-xl text-white/70 leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-white/70 leading-relaxed font-light">
                     Ask a question, report an error in an article or suggest a topic.
                 </p>
             </div>
 
-            <div className="max-w-7xl mx-auto px-6">
+            <div className="max-w-7xl mx-auto px-4 md:px-6">
                 <div className={SITE.contactEmail ? 'grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24' : 'max-w-3xl mx-auto'}>
 
                     {/* Contact Information */}
@@ -90,7 +90,7 @@ const Contact: React.FC = () => {
                     </div>
 
                     {/* Contact Form: needs a mailbox to send to */}
-                    {SITE.contactEmail && <div className="bg-[#0A1F18] p-8 md:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
+                    {SITE.contactEmail && <div className="bg-[#0A1F18] p-5 md:p-12 rounded-3xl border border-white/10 shadow-2xl relative overflow-hidden">
                         <h2 className="text-3xl font-bold mb-4 font-heading">Write a Message</h2>
                         <p className="text-white/60 text-sm mb-8">This opens the message in your own email app, where you can check it and send it.</p>
                         <form onSubmit={handleSubmit} className="space-y-6">

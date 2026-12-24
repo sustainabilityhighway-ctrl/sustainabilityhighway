@@ -4,7 +4,7 @@ import SEOHead from './SEOHead';
 
 const LeedGuide: React.FC = () => {
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-24 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-24 md:pt-32 pb-14 md:pb-20">
             <SEOHead
                 title="LEED Certification Guide Saudi Arabia | Vision 2030"
                 description="Comprehensive guide to LEED Certification in Saudi Arabia. Learn about credits, levels, and how LEED aligns with Vision 2030."
@@ -12,7 +12,7 @@ const LeedGuide: React.FC = () => {
             />
 
             {/* Header */}
-            <div className="text-center max-w-4xl mx-auto px-6 mb-16">
+            <div className="text-center max-w-4xl mx-auto px-4 md:px-6 mb-8 md:mb-16">
                 <h1 className="text-5xl md:text-6xl font-black mb-6 font-heading">
                     Understanding <span className="text-[#4CAF50]">LEED</span>
                 </h1>
@@ -22,9 +22,9 @@ const LeedGuide: React.FC = () => {
             </div>
 
             {/* What is LEED? */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="bg-[#0B2B24] rounded-3xl p-10 md:p-16 border border-white/5 shadow-2xl">
-                    <div className="flex flex-col md:flex-row gap-12 items-center">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="bg-[#0B2B24] rounded-2xl md:rounded-3xl p-5 md:p-16 border border-white/5 shadow-2xl">
+                    <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-center">
                         <div className="flex-1 space-y-6">
                             <h2 className="text-3xl font-bold font-heading text-[#C5A059]">What is LEED?</h2>
                             <p className="text-white/80 leading-relaxed text-lg">
@@ -46,7 +46,7 @@ const LeedGuide: React.FC = () => {
             </section>
 
             {/* LEED Credit Categories (Replaces Services/Levels) */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl font-bold font-heading mb-4">Core Impact Categories</h2>
                     <p className="text-white/60 max-w-2xl mx-auto">
@@ -54,9 +54,9 @@ const LeedGuide: React.FC = () => {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                     {/* Category 1 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <MapPin className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -67,7 +67,7 @@ const LeedGuide: React.FC = () => {
                     </div>
 
                     {/* Category 2 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <Leaf className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -78,7 +78,7 @@ const LeedGuide: React.FC = () => {
                     </div>
 
                     {/* Category 3 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <Droplets className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -89,7 +89,7 @@ const LeedGuide: React.FC = () => {
                     </div>
 
                     {/* Category 4 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <Zap className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -100,7 +100,7 @@ const LeedGuide: React.FC = () => {
                     </div>
 
                     {/* Category 5 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <Box className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -111,7 +111,7 @@ const LeedGuide: React.FC = () => {
                     </div>
 
                     {/* Category 6 */}
-                    <div className="bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
+                    <div className="icon-card bg-white/5 border border-white/10 p-8 rounded-xl hover:border-[#4CAF50] transition-colors group">
                         <div className="bg-[#4CAF50]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20">
                             <Wind className="text-[#4CAF50] w-7 h-7" />
                         </div>
@@ -124,8 +124,8 @@ const LeedGuide: React.FC = () => {
             </section>
 
             {/* NEW: LEED Certification Levels */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="text-center mb-8 md:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Certification Levels</h2>
                     <div className="h-1 w-24 bg-[#4CAF50] mx-auto rounded-full mb-6"></div>
                     <p className="text-white/60 max-w-2xl mx-auto">
@@ -133,25 +133,25 @@ const LeedGuide: React.FC = () => {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
                     {[
                         { level: "Certified", points: "40-49", color: "bg-[#4CAF50]", border: "border-[#4CAF50]" },
                         { level: "Silver", points: "50-59", color: "bg-gray-400", border: "border-gray-400" },
                         { level: "Gold", points: "60-79", color: "bg-[#FFD700]", border: "border-[#FFD700]" },
                         { level: "Platinum", points: "80+", color: "bg-[#E5E4E2]", border: "border-[#E5E4E2]" }
                     ].map((item, index) => (
-                        <div key={index} className={`bg-[#0B2B24] border-t-8 ${item.border} rounded-xl p-8 text-center hover:transform hover:scale-105 transition-all shadow-xl`}>
+                        <div key={index} className={`bg-[#0B2B24] border-t-8 ${item.border} rounded-xl p-4 md:p-8 text-center hover:transform hover:scale-105 transition-all shadow-xl`}>
                             <Award className={`w-12 h-12 mx-auto mb-4 ${item.level === 'Silver' ? 'text-gray-400' : item.level === 'Gold' ? 'text-[#FFD700]' : item.level === 'Platinum' ? 'text-[#E5E4E2]' : 'text-[#4CAF50]'}`} />
-                            <h3 className="text-2xl font-black mb-2 uppercase">{item.level}</h3>
-                            <p className="text-white/50 font-mono text-lg">{item.points} Points</p>
+                            <h3 className="text-lg md:text-2xl font-black mb-2 uppercase">{item.level}</h3>
+                            <p className="text-white/50 font-mono text-base md:text-lg">{item.points} Points</p>
                         </div>
                     ))}
                 </div>
             </section>
 
             {/* NEW: Iconic LEED Projects in KSA */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="text-center mb-8 md:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Green Landmarks of Saudi Arabia</h2>
                     <div className="h-1 w-24 bg-[#C5A059] mx-auto rounded-full mb-6"></div>
                     <p className="text-white/60 max-w-2xl mx-auto">
@@ -159,7 +159,7 @@ const LeedGuide: React.FC = () => {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                     {/* Project 1 */}
                     <div className="bg-[#0B2B24] rounded-2xl overflow-hidden border border-white/5 group">
                         <div className="p-8">
@@ -199,9 +199,9 @@ const LeedGuide: React.FC = () => {
             </section>
 
             {/* NEW: Certification Process Steps */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="bg-[#041612] border border-white/10 rounded-3xl p-10 md:p-16">
-                    <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="bg-[#041612] border border-white/10 rounded-2xl md:rounded-3xl p-5 md:p-16">
+                    <div className="text-center mb-8 md:mb-16">
                         <h2 className="text-3xl font-bold font-heading mb-4">How to Get Certified</h2>
                         <p className="text-white/60">A simplified roadmap for project teams.</p>
                     </div>
@@ -230,10 +230,10 @@ const LeedGuide: React.FC = () => {
             </section>
 
             {/* Why It Matters (Benefits) */}
-            <section className="max-w-7xl mx-auto px-6">
-                <div className="bg-[#C5A059]/10 rounded-3xl p-10 md:p-16 border border-[#C5A059]/20">
+            <section className="max-w-7xl mx-auto px-4 md:px-6">
+                <div className="bg-[#C5A059]/10 rounded-2xl md:rounded-3xl p-5 md:p-16 border border-[#C5A059]/20">
                     <h2 className="text-3xl font-bold text-center mb-12 font-heading text-[#C5A059]">Why LEED Matters in Vision 2030</h2>
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
                         <div className="text-center">
                             <Globe className="w-12 h-12 text-white mx-auto mb-6 opacity-80" />
                             <h3 className="text-xl font-bold mb-3 text-white">Global Competitiveness</h3>

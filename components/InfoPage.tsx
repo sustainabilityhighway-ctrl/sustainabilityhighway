@@ -9,7 +9,7 @@ interface InfoPageProps {
 
 export default function InfoPage({ title, intro, updated, children }: InfoPageProps) {
     return (
-        <main className="bg-[#041612] min-h-screen text-white pt-36 pb-20 px-6">
+        <main className="bg-[#041612] min-h-screen text-white pt-24 md:pt-36 pb-14 md:pb-20 px-6">
             <div className="max-w-3xl mx-auto">
                 <h1 className="text-4xl md:text-5xl font-black mb-6 font-heading">{title}</h1>
                 <p className="text-lg text-white/70 leading-relaxed">{intro}</p>

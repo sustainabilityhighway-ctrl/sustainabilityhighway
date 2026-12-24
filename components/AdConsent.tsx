@@ -81,10 +81,10 @@ export default function AdConsent() {
 
     if (!open) return null;
 
-    const buttonClass = 'px-5 py-3 rounded-lg border border-white/40 font-bold text-sm text-white hover:bg-white/10 transition-colors';
+    const buttonClass = 'flex-1 md:flex-none px-5 py-3 rounded-lg border border-white/40 font-bold text-sm text-white hover:bg-white/10 transition-colors';
 
     return (
-        <div role="dialog" aria-label="Advertising cookies" className="fixed bottom-0 inset-x-0 z-[60] bg-[#0B2B24] border-t border-white/20 p-5 shadow-2xl">
+        <div role="dialog" aria-label="Advertising cookies" className="fixed bottom-0 inset-x-0 z-[60] bg-[#0B2B24] border-t border-white/20 p-5 shadow-2xl max-md:p-4">
             <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center gap-4">
                 <p className="text-sm text-white/90 flex-1">
                     We would like to show ads from Google, which uses cookies to serve and personalise them. If you decline, we will not request ads. You can change your choice at any time. <Link href="/privacy-policy" className="underline text-[#7BC67E]">Privacy policy</Link>

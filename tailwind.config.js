@@ -5,6 +5,8 @@ export default {
         './app/**/*.{js,ts,jsx,tsx,mdx}',
         './components/**/*.{js,ts,jsx,tsx,mdx}',
     ],
+    // Used only inside article content, which is not scanned above
+    safelist: ['list-decimal', 'pt-20'],
     theme: {
         extend: {
             colors: {

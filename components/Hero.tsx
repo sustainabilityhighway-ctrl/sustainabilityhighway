@@ -4,7 +4,7 @@ import { ICONS } from '../constants';
 
 const Hero: React.FC = () => {
   return (
-    <section className="hero-section min-h-screen flex items-center pt-40 md:pt-48 pb-20 relative overflow-hidden">
+    <section className="hero-section min-h-screen flex items-center pt-28 md:pt-48 pb-20 relative overflow-hidden">
       <div className="hero-video-wrapper pointer-events-none">
         <img
           src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&auto=format&fit=crop&q=70"
@@ -17,7 +17,7 @@ const Hero: React.FC = () => {
       <div className="hero-overlay"></div>
 
       <div className="hero-content">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center w-full max-w-7xl mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center w-full max-w-7xl mx-auto px-1 md:px-6">
           <div className="text-left space-y-6 animate-in fade-in slide-in-from-bottom-8 duration-1000">
             <h1 className="text-5xl md:text-7xl font-black text-white tracking-tighter leading-tight drop-shadow-xl">
               BUILDING A <br />

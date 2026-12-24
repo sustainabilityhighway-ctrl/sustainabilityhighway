@@ -141,7 +141,7 @@ export default async function BlogPage(props: Props) {
         <div className="min-h-screen bg-gradient-to-b from-[#041612] to-[#0B2B24]">
             {/* Hero Section */}
             {blog.image_url && (
-                <div className="h-96 relative overflow-hidden">
+                <div className="h-60 md:h-96 relative overflow-hidden">
                     <img
                         src={blog.image_url}
                         alt={blog.title}
@@ -152,16 +152,16 @@ export default async function BlogPage(props: Props) {
             )}
 
             {/* Content */}
-            <div className="max-w-4xl mx-auto px-6 py-12 relative z-10 -mt-20">
+            <div className="max-w-4xl mx-auto px-4 md:px-6 py-8 md:py-12 relative z-10 -mt-20">
                 <Link
                     href="/insights"
-                    className="inline-flex items-center text-[#4CAF50] hover:text-[#45a049] mb-8 font-bold uppercase tracking-widest text-sm bg-black/50 px-4 py-2 rounded-full backdrop-blur-md"
+                    className="inline-flex items-center text-[#4CAF50] hover:text-[#45a049] mb-5 md:mb-8 font-bold uppercase tracking-widest text-xs md:text-sm bg-black/50 px-4 py-2 rounded-full backdrop-blur-md"
                 >
                     ← Back to Insights
                 </Link>
 
-                <article className="bg-[#041612]/80 backdrop-blur-md border border-white/10 p-10 rounded-2xl shadow-2xl">
-                    <h1 className="text-4xl md:text-5xl font-black text-white mb-6 leading-tight font-heading">
+                <article className="md:bg-[#041612]/80 md:backdrop-blur-md md:border border-white/10 md:p-10 rounded-2xl md:shadow-2xl">
+                    <h1 className="text-[1.75rem] md:text-5xl font-black text-white mb-4 md:mb-6 leading-tight font-heading">
                         {blog.title}
                     </h1>
 
@@ -178,7 +178,7 @@ export default async function BlogPage(props: Props) {
                     )}
 
                     <div
-                        className="prose prose-invert prose-lg max-w-none
+                        className="article-body prose prose-invert prose-lg max-w-none
                                prose-headings:text-white prose-headings:font-heading
                                prose-p:text-white/80 prose-p:leading-relaxed
                                prose-a:text-[#4CAF50] prose-a:no-underline hover:prose-a:underline
@@ -190,11 +190,11 @@ export default async function BlogPage(props: Props) {
 
                     {/* FAQ Section */}
                     {blog.faq_data && blog.faq_data.length > 0 && (
-                        <div className="mt-16 border-t border-white/10 pt-12">
-                            <h2 className="text-3xl font-bold text-white mb-8 font-heading">Frequently Asked Questions</h2>
-                            <div className="space-y-6">
+                        <div className="mt-10 md:mt-16 border-t border-white/10 pt-8 md:pt-12">
+                            <h2 className="text-2xl md:text-3xl font-bold text-white mb-5 md:mb-8 font-heading">Frequently Asked Questions</h2>
+                            <div className="space-y-4 md:space-y-6">
                                 {blog.faq_data.map((faq: any, index: number) => (
-                                    <div key={index} className="bg-white/5 border border-white/10 rounded-lg p-6">
+                                    <div key={index} className="bg-white/5 border border-white/10 rounded-lg p-4 md:p-6">
                                         <h3 className="text-lg font-bold text-[#4CAF50] mb-2">
                                             {faq.question}
                                         </h3>
@@ -207,7 +207,7 @@ export default async function BlogPage(props: Props) {
                         </div>
                     )}
                     {sources.length > 0 && (
-                        <section className="mt-16 border-t border-white/10 pt-10">
+                        <section className="mt-10 md:mt-16 border-t border-white/10 pt-8 md:pt-10">
                             <h2 className="text-2xl font-bold text-white mb-4 font-heading">Sources and further reading</h2>
                             <ul className="list-disc pl-6 space-y-2 text-white/80">
                                 {sources.map((source) => (

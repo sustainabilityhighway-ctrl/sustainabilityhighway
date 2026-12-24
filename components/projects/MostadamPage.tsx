@@ -4,28 +4,28 @@ import SEOHead from '../SEOHead';
 
 const MostadamPage: React.FC = () => {
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-24 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-24 md:pt-32 pb-14 md:pb-20">
             <SEOHead
                 title="Mostadam Rating System Guide | Saudi Green Building"
                 description="Everything you need to know about Mostadam, Saudi Arabia's local sustainability rating system for residential and commercial buildings."
                 url="https://sustainabilityhighway.com/projects/mostadam"
             />
             {/* Header */}
-            <div className="text-center max-w-4xl mx-auto px-6 mb-16">
+            <div className="text-center max-w-4xl mx-auto px-4 md:px-6 mb-8 md:mb-16">
                 <h1 className="text-5xl md:text-6xl font-black mb-6 font-heading">
                     <span className="text-[#C5A059]">Mostadam</span> Integration
                 </h1>
-                <p className="text-xl text-white/70 leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-white/70 leading-relaxed font-light">
                     Mostadam is a Saudi rating system for sustainable buildings and communities, aligned with the Saudi Building Code.
                 </p>
             </div>
 
             {/* Main Content */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="bg-[#0B2B24] rounded-3xl p-10 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="bg-[#0B2B24] rounded-2xl md:rounded-3xl p-5 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-64 h-64 bg-[#C5A059]/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
 
-                    <div className="flex flex-col md:flex-row gap-12 items-center relative z-10">
+                    <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-center relative z-10">
                         <div className="flex-1 space-y-8">
                             <div>
                                 <h2 className="text-3xl font-bold font-heading text-white mb-4">Why Mostadam?</h2>
@@ -63,13 +63,13 @@ const MostadamPage: React.FC = () => {
             </section>
 
             {/* Key Pillars */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="text-center mb-8 md:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Mostadam Categories</h2>
                     <div className="h-1 w-24 bg-[#C5A059] mx-auto rounded-full"></div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                     {[
                         { icon: Droplets, title: "Water Conservation", desc: "Mandatory minimums: 10% less indoor water use and 50% less potable irrigation water than the baselines." },
                         { icon: Sun, title: "Energy Performance", desc: "Compliance with the energy code or better performance than an ASHRAE baseline, plus commissioning and metering." },
@@ -78,7 +78,7 @@ const MostadamPage: React.FC = () => {
                         { icon: Award, title: "Education & Innovation", desc: "Promoting awareness and novel solutions in green building." },
                         { icon: Shield, title: "Policies & Maintenance", desc: "Ensuring long-term sustainability through operational excellence." }
                     ].map((feature, i) => (
-                        <div key={i} className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
+                        <div key={i} className="icon-card bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
                             <div className="bg-[#C5A059]/10 w-14 h-14 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#C5A059] transition-colors">
                                 <feature.icon className="text-[#C5A059] w-7 h-7 group-hover:text-[#041612] transition-colors" />
                             </div>

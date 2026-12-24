@@ -3,23 +3,23 @@ import { Globe, TrendingUp, Zap, Radio, TreeDeciduous, Recycle } from 'lucide-re
 
 const Vision2050Page: React.FC = () => {
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-24 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-24 md:pt-32 pb-14 md:pb-20">
             {/* Header */}
-            <div className="text-center max-w-4xl mx-auto px-6 mb-16">
+            <div className="text-center max-w-4xl mx-auto px-4 md:px-6 mb-8 md:mb-16">
                 <h1 className="text-5xl md:text-6xl font-black mb-6 font-heading">
                     Vision <span className="text-emerald-400">2050</span>
                 </h1>
-                <p className="text-xl text-white/70 leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-white/70 leading-relaxed font-light">
                     What Saudi Arabia has announced for the period after Vision 2030. “Vision 2050” is our heading for this topic, not the name of an official government programme.
                 </p>
             </div>
 
             {/* Main Content */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="bg-[#0A201A] rounded-3xl p-10 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="bg-[#0A201A] rounded-2xl md:rounded-3xl p-5 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-500/5 rounded-full blur-[100px]"></div>
 
-                    <div className="flex flex-col gap-12 text-center relative z-10">
+                    <div className="flex flex-col gap-8 md:gap-12 text-center relative z-10">
                         <h2 className="text-4xl font-bold font-heading text-white">The Road to Net Zero</h2>
                         <p className="text-white/80 leading-relaxed text-lg max-w-3xl mx-auto">
                             In 2021 Saudi Arabia announced an aim to reach net-zero emissions by 2060 through its circular carbon economy approach. The target covers emissions produced within the Kingdom, not those from exported oil and gas used elsewhere.
@@ -47,8 +47,8 @@ const Vision2050Page: React.FC = () => {
             </section>
 
             {/* Strategic Pillars */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="text-center mb-8 md:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">Strategic Pillars</h2>
                     <div className="h-1 w-24 bg-emerald-400 mx-auto rounded-full"></div>
                 </div>
@@ -104,8 +104,8 @@ const Vision2050Page: React.FC = () => {
                 </div>
             </section>
             {/* Video Section */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
                     <div className="space-y-8">
                         <div>
                             <h2 className="text-3xl font-bold font-heading text-white mb-4">NEOM & The Line</h2>

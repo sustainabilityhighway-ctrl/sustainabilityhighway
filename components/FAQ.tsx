@@ -29,13 +29,13 @@ const FAQ: React.FC = () => {
     const [openIndex, setOpenIndex] = useState<number | null>(0);
 
     return (
-        <section className="py-24 bg-[#041612] relative overflow-hidden">
+        <section className="py-14 md:py-24 bg-[#041612] relative overflow-hidden">
             {/* Background Elements */}
             <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#4CAF50]/5 rounded-full blur-[120px] -z-10"></div>
             <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#C5A059]/5 rounded-full blur-[120px] -z-10"></div>
 
             <div className="max-w-4xl mx-auto px-6">
-                <div className="text-center mb-16 space-y-4">
+                <div className="text-center mb-8 md:mb-16 space-y-4">
                     <span className="text-[#C5A059] font-bold uppercase tracking-widest text-sm flex items-center justify-center gap-2">
                         <HelpCircle className="w-4 h-4" /> FAQ
                     </span>
@@ -55,12 +55,12 @@ const FAQ: React.FC = () => {
                         >
                             <button
                                 onClick={() => setOpenIndex(prev => prev === index ? null : index)}
-                                className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
+                                className="w-full flex items-center justify-between gap-3 p-4 md:p-6 text-left focus:outline-none"
                             >
-                                <span className={`text-lg font-semibold transition-colors ${openIndex === index ? 'text-[#C5A059]' : 'text-white'}`}>
+                                <span className={`text-base md:text-lg font-semibold transition-colors ${openIndex === index ? 'text-[#C5A059]' : 'text-white'}`}>
                                     {faq.question}
                                 </span>
-                                <div className={`p-2 rounded-full transition-colors ${openIndex === index ? 'bg-[#C5A059]/20 text-[#C5A059]' : 'bg-white/5 text-white/50'}`}>
+                                <div className={`shrink-0 p-2 rounded-full transition-colors ${openIndex === index ? 'bg-[#C5A059]/20 text-[#C5A059]' : 'bg-white/5 text-white/50'}`}>
                                     {openIndex === index ? <Minus className="w-5 h-5" /> : <Plus className="w-5 h-5" />}
                                 </div>
                             </button>
@@ -68,7 +68,7 @@ const FAQ: React.FC = () => {
                                 className={`grid transition-all duration-300 ease-in-out ${openIndex === index ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
                             >
                                 <div className="overflow-hidden">
-                                    <div className="p-6 pt-0 text-white/70 leading-relaxed border-t border-white/5 mt-2">
+                                    <div className="p-4 md:p-6 pt-3 md:pt-0 text-white/70 leading-relaxed border-t border-white/5 mt-2">
                                         {faq.answer}
                                     </div>
                                 </div>

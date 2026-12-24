@@ -41,9 +41,9 @@ export default async function InsightsPage() {
     const blogs = await getBlogs();
 
     return (
-        <div className="min-h-screen bg-gradient-to-b from-[#041612] to-[#0B2B24] py-24 px-6 pt-32">
+        <div className="min-h-screen bg-gradient-to-b from-[#041612] to-[#0B2B24] pb-14 md:pb-24 px-4 md:px-6 pt-24 md:pt-32">
             <div className="max-w-7xl mx-auto">
-                <div className="text-center mb-16">
+                <div className="text-center mb-8 md:mb-16">
                     <h1 className="text-5xl font-black text-white mb-4 uppercase tracking-tight font-heading">
                         Sustainability <span className="text-[#C5A059]">Insights</span>
                     </h1>
@@ -52,15 +52,15 @@ export default async function InsightsPage() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                     {blogs.map((blog: any) => (
                         <Link
                             key={blog.id}
                             href={`/blogs/${blog.slug || blog.id}`}
-                            className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-[#4CAF50] transition-all duration-300 hover:transform hover:scale-105 flex flex-col"
+                            className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-[#4CAF50] transition-all duration-300 hover:transform md:hover:scale-105 flex flex-row md:flex-col"
                         >
                             {blog.image_url ? (
-                                <div className="h-48 overflow-hidden bg-gray-800">
+                                <div className="w-28 shrink-0 md:w-auto md:h-48 overflow-hidden bg-gray-800">
                                     <img
                                         src={blog.image_url}
                                         alt={blog.title}
@@ -68,16 +68,16 @@ export default async function InsightsPage() {
                                     />
                                 </div>
                             ) : (
-                                <div className="h-48 overflow-hidden bg-gray-800 flex items-center justify-center">
+                                <div className="w-28 shrink-0 md:w-auto md:h-48 overflow-hidden bg-gray-800 flex items-center justify-center">
                                     <span className="text-white/20 text-4xl font-bold font-heading">SH</span>
                                 </div>
                             )}
-                            <div className="p-6 flex flex-col flex-grow">
-                                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-[#4CAF50] transition-colors line-clamp-2 font-heading">
+                            <div className="p-4 md:p-6 flex flex-col flex-grow min-w-0">
+                                <h3 className="text-base leading-snug md:text-xl font-bold text-white mb-3 group-hover:text-[#4CAF50] transition-colors line-clamp-4 md:line-clamp-2 font-heading">
                                     {blog.title}
                                 </h3>
                                 {blog.meta_description && (
-                                    <p className="text-white/60 text-sm line-clamp-3 mb-6 leading-relaxed">
+                                    <p className="max-md:hidden text-white/60 text-sm line-clamp-3 mb-6 leading-relaxed">
                                         {blog.meta_description}
                                     </p>
                                 )}

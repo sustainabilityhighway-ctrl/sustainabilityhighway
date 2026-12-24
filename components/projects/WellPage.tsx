@@ -3,23 +3,23 @@ import { Heart, Activity, Sun, Moon, Wind, Coffee, Music, Smile, Droplets } from
 
 const WellPage: React.FC = () => {
     return (
-        <div className="bg-[#041612] min-h-screen text-white pt-24 pb-20">
+        <div className="bg-[#041612] min-h-screen text-white pt-24 md:pt-32 pb-14 md:pb-20">
             {/* Header */}
-            <div className="text-center max-w-4xl mx-auto px-6 mb-16">
+            <div className="text-center max-w-4xl mx-auto px-4 md:px-6 mb-8 md:mb-16">
                 <h1 className="text-5xl md:text-6xl font-black mb-6 font-heading">
                     The <span className="text-blue-400">WELL</span> Standard
                 </h1>
-                <p className="text-xl text-white/70 leading-relaxed font-light">
+                <p className="text-lg md:text-xl text-white/70 leading-relaxed font-light">
                     Putting people first. The WELL Building Standard focuses exclusively on the health and wellness of the people in buildings.
                 </p>
             </div>
 
             {/* Main Content */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="bg-[#0E1528] rounded-3xl p-10 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="bg-[#0E1528] rounded-2xl md:rounded-3xl p-5 md:p-16 border border-white/5 shadow-2xl relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
 
-                    <div className="flex flex-col md:flex-row gap-12 items-center relative z-10">
+                    <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-center relative z-10">
                         <div className="flex-1 space-y-8">
                             <div>
                                 <h2 className="text-3xl font-bold font-heading text-blue-400 mb-4">Building for Wellness</h2>
@@ -51,8 +51,8 @@ const WellPage: React.FC = () => {
             </section>
 
             {/* Concepts Grid */}
-            <section className="max-w-7xl mx-auto px-6 mb-24">
-                <div className="text-center mb-16">
+            <section className="max-w-7xl mx-auto px-4 md:px-6 mb-14 md:mb-24">
+                <div className="text-center mb-8 md:mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold font-heading mb-4">10 Concepts of WELL</h2>
                     <div className="h-1 w-24 bg-blue-400 mx-auto rounded-full"></div>
                 </div>

@@ -37,8 +37,8 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
         <div className="bg-[#041612] text-white">
 
             {/* SECTION 1: LEED KSA Info (Information Scraped/Adapted) */}
-            <section className="py-24 relative overflow-hidden">
-                <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <section className="py-14 md:py-24 relative overflow-hidden">
+                <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
                     {/* Text Content */}
                     <div className="order-2 lg:order-1 space-y-8 animate-in slide-in-from-left duration-1000">
@@ -83,16 +83,16 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         <img
                             src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&auto=format&fit=crop&q=60"
                             alt="Office interior (stock photo)"
-                            className="rounded-2xl shadow-2xl w-full h-[500px] object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500"
+                            className="rounded-2xl shadow-2xl w-full h-60 md:h-[500px] object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500"
                         />
                     </div>
                 </div>
             </section>
 
             {/* SECTION 2: Green Construction & Vision 2030 (Based on Search) */}
-            <section className="py-24 bg-[#08201A] relative">
+            <section className="py-14 md:py-24 bg-[#08201A] relative">
                 <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center max-w-3xl mx-auto mb-16">
+                    <div className="text-center max-w-3xl mx-auto mb-8 md:mb-16">
                         <h2 className="text-[#4CAF50] font-bold uppercase tracking-widest text-sm mb-4">Vision 2030</h2>
                         <h3 className="text-4xl md:text-5xl font-bold mb-6 font-heading">The Future of Green Construction</h3>
                         <p className="text-white/60 text-lg">
@@ -100,9 +100,9 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
                         {/* Card 1: Renewable Energy */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
                             <div className="bg-[#4CAF50]/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Zap className="text-[#4CAF50] w-8 h-8" />
                             </div>
@@ -113,7 +113,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Card 2: Water Conservation */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
                             <div className="bg-[#4CAF50]/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Droplets className="text-[#4CAF50] w-8 h-8" />
                             </div>
@@ -124,7 +124,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Card 3: Sustainable Materials */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-colors group">
                             <div className="bg-[#4CAF50]/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Leaf className="text-[#4CAF50] w-8 h-8" />
                             </div>
@@ -138,18 +138,18 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION: The Benefits (Why) */}
-            <section className="py-24 bg-[#061A16] relative overflow-hidden">
+            <section className="py-14 md:py-24 bg-[#061A16] relative overflow-hidden">
                 <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center mb-16">
+                    <div className="text-center mb-8 md:mb-16">
                         <span className="text-[#C5A059] font-bold uppercase tracking-widest text-sm">Why It Matters</span>
                         <h2 className="text-3xl md:text-5xl font-bold mt-4 text-white font-heading">
                             Benefits Beyond <span className="gold-text">Compliance</span>
                         </h2>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
                         {/* Benefit 1 */}
-                        <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
+                        <div className="icon-card bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
                             <div className="bg-[#C5A059]/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059]/20 transition-colors">
                                 <TrendingUp className="text-[#C5A059] w-7 h-7" />
                             </div>
@@ -160,7 +160,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Benefit 2 */}
-                        <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
+                        <div className="icon-card bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
                             <div className="bg-[#C5A059]/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059]/20 transition-colors">
                                 <Users className="text-[#C5A059] w-7 h-7" />
                             </div>
@@ -171,7 +171,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Benefit 3 */}
-                        <div className="bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
+                        <div className="icon-card bg-white/5 p-8 rounded-2xl border border-white/10 hover:border-[#C5A059]/50 transition-all duration-300 group">
                             <div className="bg-[#C5A059]/10 w-14 h-14 rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#C5A059]/20 transition-colors">
                                 <Globe className="text-[#C5A059] w-7 h-7" />
                             </div>
@@ -185,9 +185,9 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION: Expertise / Services */}
-            <section className="py-24 bg-[#08201A] relative overflow-hidden">
+            <section className="py-14 md:py-24 bg-[#08201A] relative overflow-hidden">
                 <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center mb-16">
+                    <div className="text-center mb-8 md:mb-16">
                         <span className="text-[#4CAF50] font-bold uppercase tracking-widest text-sm">Topics</span>
                         <h2 className="text-3xl md:text-5xl font-bold mt-4 text-white font-heading">
                             What We <span className="text-[#4CAF50]">Cover</span>
@@ -197,9 +197,9 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                         {/* Service 1 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#4CAF50]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Award className="text-[#4CAF50] w-6 h-6" />
                             </div>
@@ -210,7 +210,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Service 2 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#C5A059]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#C5A059]/20 transition-colors">
                                 <Star className="text-[#C5A059] w-6 h-6" />
                             </div>
@@ -221,7 +221,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Service 3 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#4CAF50]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Heart className="text-[#4CAF50] w-6 h-6" />
                             </div>
@@ -232,7 +232,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Service 4 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#4CAF50]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <Map className="text-[#4CAF50] w-6 h-6" />
                             </div>
@@ -243,7 +243,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Service 5 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#C5A059]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#C5A059]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#C5A059]/20 transition-colors">
                                 <Zap className="text-[#C5A059] w-6 h-6" />
                             </div>
@@ -254,7 +254,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Service 6 */}
-                        <div className="bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
+                        <div className="icon-card bg-[#041612] p-8 rounded-xl border border-white/5 hover:border-[#4CAF50]/50 transition-all duration-300 group hover:-translate-y-2">
                             <div className="bg-[#4CAF50]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 group-hover:bg-[#4CAF50]/20 transition-colors">
                                 <CheckCircle className="text-[#4CAF50] w-6 h-6" />
                             </div>
@@ -268,15 +268,15 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION 3: Visual Feature (Green Construction) */}
-            <section className="py-24">
-                <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <section className="py-14 md:py-24">
+                <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
                     {/* Image Content */}
                     <div className="relative group">
                         <div className="absolute inset-0 bg-[#4CAF50] rounded-2xl transform -translate-x-4 translate-y-4 group-hover:-translate-x-2 group-hover:translate-y-2 transition-transform duration-500 -z-10 opacity-20"></div>
                         <img
                             src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=800&auto=format&fit=crop&q=60"
                             alt="Modern building facade (stock photo)"
-                            className="rounded-2xl shadow-2xl w-full h-[500px] object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500"
+                            className="rounded-2xl shadow-2xl w-full h-60 md:h-[500px] object-cover filter brightness-90 group-hover:brightness-100 transition-all duration-500"
                         />
                     </div>
 
@@ -298,7 +298,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                                 Saudi Arabia has announced an aim to reach net-zero emissions by 2060.
                             </p>
                         </div>
-                        <Link href="/leed-guide" className="inline-flex items-center gap-2 text-[#4CAF50] font-bold uppercase tracking-widest hover:text-white transition-colors mt-4">
+                        <Link href="/leed-guide" className="inline-flex items-center gap-2 text-[#4CAF50] font-bold uppercase tracking-widest hover:text-white transition-colors mt-4 py-2">
                             Read Guidelines <BookOpen className="w-5 h-5" />
                         </Link>
                     </div>
@@ -306,7 +306,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION: Stats / Impact */}
-            <section className="py-20 bg-[#061A16] border-y border-white/5 relative">
+            <section className="py-14 md:py-20 bg-[#061A16] border-y border-white/5 relative">
                 <div className="max-w-7xl mx-auto px-6 relative z-10">
                     <div className="text-center mb-12">
                         <span className="text-[#4CAF50] font-bold uppercase tracking-widest text-sm">Saudi Green Initiative</span>
@@ -314,7 +314,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                             National <span className="gold-text">Targets</span>
                         </h2>
                     </div>
-                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 text-center">
                         <div className="space-y-2 group">
                             <div className="flex justify-center mb-4 group-hover:scale-110 transition-transform">
                                 <Globe className="w-10 h-10 text-[#4CAF50]" />
@@ -349,9 +349,9 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION: Our Process (How) */}
-            <section className="py-24 bg-[#041612] border-t border-white/5">
+            <section className="py-14 md:py-24 bg-[#041612] border-t border-white/5">
                 <div className="max-w-7xl mx-auto px-6">
-                    <div className="flex flex-col md:flex-row gap-4 items-end justify-between mb-16">
+                    <div className="flex flex-col md:flex-row gap-4 md:items-end justify-between mb-8 md:mb-16">
                         <div>
                             <span className="text-[#4CAF50] font-bold uppercase tracking-widest text-sm">How It Works</span>
                             <h2 className="text-3xl md:text-5xl font-bold mt-4 font-heading">
@@ -427,7 +427,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             </section>
 
             {/* SECTION: Insights / News */}
-            <section className="py-24 bg-[#05100E] relative overflow-hidden">
+            <section className="py-14 md:py-24 bg-[#05100E] relative overflow-hidden">
                 <div className="max-w-7xl mx-auto px-6">
                     <div className="flex items-center justify-between mb-12">
                         <div>
@@ -441,15 +441,15 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </Link>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
                         {displayBlogs.map((blog, index) => (
                             <Link key={blog.slug || index} href={`/blogs/${blog.slug}`} className="group cursor-pointer">
-                                <div className="h-48 overflow-hidden rounded-xl mb-6 relative">
+                                <div className="h-48 overflow-hidden rounded-xl mb-4 md:mb-6 relative">
                                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
                                     <img src={blog.image_url || 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&auto=format&fit=crop&q=60'} alt={blog.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
                                 </div>
-                                <span className="text-[#4CAF50] text-xs font-bold uppercase tracking-widest">{blog.topic_tags || 'Latest Insight'}</span>
-                                <h4 className="text-xl font-bold mt-2 mb-3 group-hover:text-[#C5A059] transition-colors line-clamp-2">{blog.title}</h4>
+                                <span className="text-[#4CAF50] text-xs font-bold uppercase tracking-widest">{(Array.isArray(blog.topic_tags) ? blog.topic_tags[0] : blog.topic_tags) || 'Latest Insight'}</span>
+                                <h4 className="text-xl font-bold mt-2 mb-3 group-hover:text-[#C5A059] transition-colors line-clamp-3 md:line-clamp-2">{blog.title}</h4>
                                 <p className="text-white/60 text-sm line-clamp-3">
                                     {blog.excerpt || blog.meta_description}
                                 </p>
@@ -463,7 +463,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
             <FAQ />
 
             {/* SECTION: Video Feature (SGI) */}
-            <section className="py-24 bg-[#030e0b] relative overflow-hidden border-t border-white/5">
+            <section className="py-14 md:py-24 bg-[#030e0b] relative overflow-hidden border-t border-white/5">
                 <div className="max-w-7xl mx-auto px-6 text-center mb-12 relative z-10">
                     <span className="text-[#C5A059] font-bold uppercase tracking-widest text-sm">Vision 2030</span>
                     <h2 className="text-3xl md:text-5xl font-bold mt-4 text-white font-heading">
@@ -479,7 +479,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                 <div className="max-w-5xl mx-auto px-6 relative z-10">
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                         {/* Image 1: Renewable Energy */}
-                        <div className="relative h-64 rounded-2xl overflow-hidden group">
+                        <div className="relative h-40 md:h-64 rounded-2xl overflow-hidden group">
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
                             <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&auto=format&fit=crop&q=60" alt="Solar Energy" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
                             <div className="absolute bottom-4 left-4 z-20">
@@ -488,7 +488,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Image 2: Greening the Desert */}
-                        <div className="relative h-64 rounded-2xl overflow-hidden group">
+                        <div className="relative h-40 md:h-64 rounded-2xl overflow-hidden group">
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
                             <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=600&auto=format&fit=crop&q=60" alt="Nature" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
                             <div className="absolute bottom-4 left-4 z-20">
@@ -497,7 +497,7 @@ const HomeBody: React.FC<HomeBodyProps> = ({ initialBlogs = [] }) => {
                         </div>
 
                         {/* Image 3: Future Cities */}
-                        <div className="relative h-64 rounded-2xl overflow-hidden group">
+                        <div className="relative h-40 md:h-64 rounded-2xl overflow-hidden group">
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors z-10"></div>
                             <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=60" alt="Green City" className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700" />
                             <div className="absolute bottom-4 left-4 z-20">
